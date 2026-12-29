@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SleepToggleはMacのスリープ無効化をメニューバーから切り替える、小さなmacOSアプリです。">
+<meta name="theme-color" content="#f4f4ed">
+<title>SleepToggle — Macのスリープを、手元で。</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap"><a class="brand" href="./"><span class="brand-icon" aria-hidden="true">☀</span> SleepToggle</a><a class="nav" href="https://github.com/msrx9/SleepToggle-downloads/releases">リリース履歴 <span aria-hidden="true">↗</span></a></header>
+<main>
+<section class="hero wrap">
+<div class="intro"><p class="eyebrow">A SMALL UTILITY FOR YOUR MAC</p><h1>Macのスリープを、<br>手元で切り替える。</h1><p class="lead">起こしておきたいときも、休ませたいときも。<br>メニューバーの小さなアイコンから、<br>スリープ設定をシンプルに切り替え。</p><a class="download" href="https://github.com/msrx9/SleepToggle-downloads/releases/download/v1.0.0/SleepToggle-1.0.0-macos-arm64.zip"><span aria-hidden="true">↓</span> Mac版をダウンロード</a><p class="meta">v1.0.0 · Apple Silicon · ZIP<br>macOS 12以降対象／実機確認：macOS 27.2.1</p><p class="disclosure">Developer ID署名・Apple公証は未対応です。<br><a href="#install">初回起動について確認する →</a></p></div>
+<div class="visual" aria-label="メニューバー操作のイメージ。太陽アイコンはスリープ無効を示します。"><div class="visual-top"><span class="dot"></span><span>YOUR MAC, AWAKE.</span></div><div class="mock-desktop"><div class="mock-bar"><span>Finder</span><span class="mock-icons">⌕ <b>☀</b> <span>◉</span> ▰</span></div><div class="mock-menu"><p class="menu-status"><span class="live-dot"></span>スリープ無効化 ON</p><div class="rule"></div><p><span>✓</span> Enable — スリープを無効化</p><p><span></span> Disable — 通常スリープに戻す</p><div class="rule"></div><p class="muted"><span></span>状態を更新</p></div><span class="orb" aria-hidden="true"></span><div class="visual-caption"><span class="sun" aria-hidden="true">☀</span><p>今の状態が、ひと目で。<small>太陽は起きたまま。月は通常スリープ。</small></p></div></div><p class="visual-note">操作イメージ · Dockには表示されません</p></div>
+</section>
+<section class="features wrap" aria-label="特徴"><article><span class="number">01 / MENU BAR</span><h2>必要なとき、すぐそこに。</h2><p>ウインドウを開かずに切り替え。状態はアイコン、ツールチップ、メニューで確認できます。</p></article><article><span class="number">02 / NATIVE AUTH</span><h2>認証は、macOSに。</h2><p>変更時はmacOS標準の管理者認証を使用。パスワードの保存やsudoersの変更は行いません。</p></article><article><span class="number">03 / KEEP IT SIMPLE</span><h2>設定を、正しく表示。</h2><p>起動時やメニュー表示時に実際の設定を読み取ります。アプリを終了しても設定は維持されます。</p></article></section>
+<section class="setup wrap" id="install"><div><p class="eyebrow">GET STARTED</p><h2>使いはじめるまで、<br>あと少し。</h2><p>配布バイナリはApple Silicon専用です。<br>Intel Mac向けバイナリは提供していません。</p></div><ol><li><h3>ダウンロードして、移動。</h3><p>ZIPを展開し、SleepToggle.appを「アプリケーション」フォルダに移動します。</p></li><li><h3>初回起動の条件を確認。</h3><p>このアプリはアドホック署名のみで、Appleの公証を受けていません。ダウンロードしたアプリはmacOSに起動をブロックされる場合があります。<a href="https://support.apple.com/ja-jp/102445">Appleの安全なアプリ起動ガイド</a>を確認し、配布元を信頼できる場合にのみ使用してください。</p></li><li><h3>メニューバーから切り替え。</h3><p>☀ 太陽＝スリープ無効、☾ 月＝通常スリープ。Enable／Disableを選び、必要な管理者認証を完了します。</p></li></ol></section>
+<section class="notes wrap"><h2>使う前に知っておきたいこと</h2><details><summary>リモート接続のために使えますか？</summary><p>Chrome Remote Desktopなどで使うMacのスリープ無効化を切り替えるために作りました。接続の維持は機種や電源・ネットワーク環境にも依存し、保証するものではありません。最初の確認は蓋を開けた状態で行ってください。</p></details><details><summary>何の設定を変更しますか？</summary><p><code>pmset -a disablesleep 1 / 0</code> を切り替えます。電源接続時・バッテリー駆動時の両方に影響します。アプリ終了後も設定は残ります。持ち運ぶ前にDisableで通常スリープへ戻してください。</p></details><details><summary>ログイン時に自動起動できますか？</summary><p>システム設定 → 一般 → ログイン項目からSleepToggleを追加してください。ダウンロードしたアプリが自動でログイン項目を変更することはありません。</p></details><details><summary>ファイルの整合性を確認したい</summary><p><a href="https://github.com/msrx9/SleepToggle-downloads/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256チェックサム</a>を公開しています。ZIPのチェックサムと照合できます。</p></details></section>
+</main>
+<footer class="wrap"><span class="brand">☀ SleepToggle</span><p>A little switch. A more useful Mac.</p><a href="https://github.com/msrx9/SleepToggle-downloads/issues">不具合を報告 ↗</a></footer>
+</body>
+</html>
