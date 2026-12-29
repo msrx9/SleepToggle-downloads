@@ -1,6 +1,6 @@
 # SleepToggle — Downloads
 
-macOSのスリープ無効化をメニューバーから切り替えるアプリです。
+Chrome Remote Desktopなどでリモート接続するMacに向けて、スリープ無効化をメニューバーから切り替えるアプリです。
 
 **[ダウンロード・使い方](https://msrx9.github.io/SleepToggle-downloads/)** · **[Releases](https://github.com/msrx9/SleepToggle-downloads/releases)**
 
